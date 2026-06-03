@@ -1,12 +1,40 @@
-# Xandrea Harshey Services Inc. Landing Page Starter
+# Xandrea Harshey Services Inc. Website
 
-Static landing page starter inspired by the supplied Carolwood Estates capture.
+Next.js App Router website with a floating AI assistant for Xandrea Harshey Services Inc.
 
-## Files
+## AI Assistant
 
-- `index.html` contains the page sections and placeholder content.
-- `styles.css` contains the luxury editorial layout and visual system.
-- `script.js` controls the mobile menu and header state.
-- `assets/` contains the supplied logo, compressed hero background video, and local placeholder imagery.
+The assistant uses NVIDIA's OpenAI-compatible DeepSeek Flash endpoint on the server only.
 
-Open `index.html` directly in a browser to preview the page.
+- Company knowledge lives in `data/xandrea-knowledge.txt`.
+- The chat API route is `app/api/chat/route.ts`.
+- The floating chat widget is `components/XandreaChatBot.tsx`.
+- The API key belongs in `.env.local` as `NVIDIA_API_KEY`.
+
+Use `.env.local.example` as the format reference:
+
+```bash
+NVIDIA_API_KEY=your_nvidia_api_key_here
+```
+
+## Local Development
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the site locally:
+
+```bash
+npm run dev
+```
+
+Open `http://localhost:3000`.
+
+Build for production:
+
+```bash
+npm run build
+```
